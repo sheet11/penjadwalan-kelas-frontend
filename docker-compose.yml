@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  vue-app:
+    build: .
+    ports:
+      - "8082:80"  # Changed from 8080:80
+    container_name: vue-docker-app
+    restart: unless-stopped
